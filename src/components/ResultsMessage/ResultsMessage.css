@@ -1,0 +1,29 @@
+.results-message {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.results-message__icon {
+  width: 96px;
+  height: 96px;
+  margin-bottom: 40px;
+}
+
+.results-message__title {
+  margin: 0 0 16px;
+  font-family: 'Roboto Slab', Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 30px;
+}
+
+.results-message__text {
+  margin: 0;
+  font-size: 18px;
+  line-height: 24px;
+  color: #b6bcbf;
+}
