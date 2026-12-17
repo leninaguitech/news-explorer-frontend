@@ -1,0 +1,12 @@
+@import url('./vendor/normalize.css');
+@import url('./vendor/fonts.css');
+
+.page {
+  min-width: 320px;
+  margin: 0;
+  background-color: #fff;
+  color: #1a1b22;
+  font-family: 'Roboto', Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
